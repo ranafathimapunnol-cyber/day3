@@ -1,0 +1,5 @@
+h3::before {
+  content: url( <img src="https://pixabay.com/get/g4e6bb9fdbfea48d69af143f40bb3ee36595876a70c5fdc5843b336055fefc8a4bd1c52d8865dc1e4cc936e88d18030ca7d2de1334e998ac190aacaf88c8e4e48_640.gif" 
+         alt="Smiling GIF">);
+}
+

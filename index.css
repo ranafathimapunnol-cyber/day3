@@ -1,0 +1,28 @@
+ /* h2{ 
+  color: burlywood;
+} */
+/* #veg1{
+color: rgb(253, 0, 0);
+
+}
+
+.fruit{
+  color: rgb(0, 113, 17);
+}
+.veg{
+  color: blue;
+}
+
+*{
+  color: rgb(56, 95, 15);
+  background-color: bisque;
+  border: 2px solid rgb(5, 5, 5);
+  margin: 50px;
+  padding: 50px;
+} */
+
+.static{
+  position: relative;
+  color: blueviolet;
+  background-color: brown;
+}
